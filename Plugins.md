@@ -5,4 +5,4 @@ Plugins: https://github.com/andyb129/AndroidStudioPluginsNPlay
 3) ADB Idea 
 4) Key Promoter
 5) Parcelable Class Generator
-6) Mark-down navigator
+6) Markdown navigator

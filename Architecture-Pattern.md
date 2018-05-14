@@ -1,1 +1,3 @@
-MVP https://antonioleiva.com/mvp-android/
+### MVP
+Sample MVP Project
+* https://github.com/suada-haji/AndroidMVP
